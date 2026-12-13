@@ -1,6 +1,0 @@
-{
-  "name": "ShipPath — Beginner Guide to GitHub, Vercel & Neon",
-  "description": "Step-by-step interactive tutorials for deploying Gemini AI Studio code with GitHub, Vercel, and Neon Postgres.",
-  "requestFramePermissions": [],
-  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
-}
